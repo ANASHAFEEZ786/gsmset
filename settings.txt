@@ -1,0 +1,4 @@
+apn=internet;
+interval=60;
+server=myserver.com;
+port=5000;
